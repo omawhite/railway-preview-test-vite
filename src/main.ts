@@ -13,6 +13,7 @@ document.querySelector<HTMLDivElement>("#app")!.innerHTML = `
   </div>
   <div>
     <h1>Hello from the Railway preview</h1>
+    <!-- This is a preview powered by Railway -->
     <p>Edit <code>src/main.ts</code> and save to test <code>HMR</code></p>
   </div>
   <button id="counter" type="button" class="counter"></button>
